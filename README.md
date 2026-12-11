@@ -1,25 +1,30 @@
-# John Tiempo portfolio
+# John Carlo Tiempo • Drawbridge v2
 
-A personal portfolio for John Carlo Tiempo, known professionally as John. Civil engineering, commercial construction, custom software, AI automation, and e-commerce experience.
+This directory is both the source and the static site. Open index.html directly, or run
+`python -m http.server 8000` from its parent and visit
+`http://localhost:8000/carlo-tiempo-portfolio/`. No installation, API keys, tracking or build.
+Keep .nojekyll and relative paths for GitHub Pages.
 
-## Run locally
+## Editing
 
-Serve this directory with any static HTTP server and open the address it prints. No installation or build is required.
+- index.html contains all copy, contact links, experience and projects. Duplicate a workbench details element and use data-kind construction, automation or tools. Native disclosures work offline and without JavaScript.
+- app.js adds filtering, copy email on supported origins, motion pause and replay. style.css controls breakpoints, color, type and motion. Test narrow screens and reduced motion after edits.
+- assets/athena-demo and terminus-interface are public portfolio screenshots. Each full JPEG opens from its 840px WebP preview. Use only cleared examples with synthetic records. Update both files, the alt text and the caption together.
+- assets/barber.svg and plan.svg are original 620×400 illustrations. Replace the corresponding figure contents if approved screenshots become available. Keep concept captions until then.
+- The inline SVG in index.html defines the truss, pier, boat and gears. The repeated leaf is reflected across midspan. CSS drives the shared 12-second cycle with a 28:16 gear ratio. Edit the raise, pass and crossing keyframes together. The diagram is illustrative. assets/sky.svg supplies faint dots and assets/mark.svg is the truss favicon.
+- Space Grotesk is a local Latin variable font subset. See assets/OFL.txt. The original résumé remains under resume and the contact link uses GitHub's PDF preview.
 
-## Publish on GitHub Pages
+## Checks
 
-Publish the `main` branch from the root directory in repository Settings, Pages. The application uses relative asset paths and supports both user and project Pages URLs.
+At the project path confirm Work, About, Say hello, Back to top and both screenshot links.
+Tab from Skip to content to See my work. Use Enter to open and close the notes and timelines.
+The workbench has 8 projects, including 3 construction, 3 automation and 2 utilities.
+Disable JavaScript to check that all 8 remain readable. With reduced motion enabled
+there should be no looping animation, smooth scroll or lifting.
 
-## Update content
+## After hours
 
-- `index.html`: main page, experience, contact details, and featured projects.
-- `app.js`: project index and case-study details.
-- `style.css`: typography, colors, layout, and responsive rules.
-- `assets/mark.svg`: favicon.
-- `resume/John-Carlo-Tiempo-AI-Automation-Resume.pdf`: two-page, photo-free AI automation resume. Direct public PDF link: https://deusmac.github.io/carlo-tiempo-portfolio/resume/John-Carlo-Tiempo-AI-Automation-Resume.pdf
-
-The page works without a build tool. Fonts are requested from Google Fonts, with local fallbacks. No analytics, accounts, tracking scripts, or backend services are included. The copy-email action requires browser clipboard permission; an actionable fallback is displayed if unavailable. The experience selector switches between engineering/construction and automation/e-commerce timelines.
-
-## Content
-
-The portrait is supplied by John. The Athena screenshot shows the actual application from a local compiled build with isolated synthetic demonstration records. The Terminus screenshot shows the actual original offline tool with its default example. Images can be opened at full size. These screenshots demonstrate the interfaces, not validation of every feature or calculation. Private source code, client credentials, operational datasets, license identifiers, and financial details are not included. Ongoing work and prototype features are labeled in project notes.
+Open black hole launches an optional canvas illustration. Its star and particle data
+are created only on first use. Close or Escape restores focus to the opener. Both
+scenes respect reduced motion. Without JavaScript the complete static bridge,
+projects and timelines remain visible, and animation controls are omitted.

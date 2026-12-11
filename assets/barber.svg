@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400">
+<defs>
+<pattern id="stripe" width="90" height="90" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+<rect width="90" height="90" fill="white"/><path stroke="#ef5144" stroke-width="26" d="M0 15H90"/><path stroke="#1d53d7" stroke-width="26" d="M0 60H90"/>
+</pattern>
+</defs>
+<rect width="620" height="400" fill="#ffda68"/>
+<g stroke="#092059" stroke-width="6" stroke-linejoin="round">
+<g transform="rotate(10 380 200)">
+<rect x="213" y="106" width="300" height="210" rx="16" fill="#092059"/>
+<rect x="203" y="95" width="300" height="210" rx="16" fill="#fff9df"/>
+<path d="M203 156H503M400 157V305" stroke-dasharray="8 7"/>
+<path d="M260 216h100m-100 20h62m-62 20h83" stroke-width="8"/>
+<circle cx="450" cy="230" r="30" fill="#89c6ff"/><path d="m434 230 12 12 21-25" fill="none"/>
+<text x="252" y="137" font-size="28" font-family="monospace" font-weight="bold" stroke="none" fill="#092059">BARBERBOOK PH</text>
+</g>
+<g transform="rotate(-13 170 200)">
+<circle cx="170" cy="84" r="36" fill="#fff9df"/>
+<rect x="125" y="94" width="90" height="210" fill="url(#stripe)"/>
+<path stroke="white" opacity=".65" stroke-width="13" d="M142 109V292"/>
+<rect x="114" y="78" width="112" height="28" rx="12" fill="#699afa"/>
+<rect x="114" y="290" width="112" height="28" rx="12" fill="#699afa"/>
+<path d="M125 319h90l-19 23h-52z" fill="#092059"/>
+</g></g>
+<path fill="#092059" d="M480 28q0 39 34 39-34 0-34 39 0-39-34-39 34 0 34-39M84 200q0 26 21 26-21 0-21 26 0-26-21-26 21 0 21-26"/>
+</svg>
