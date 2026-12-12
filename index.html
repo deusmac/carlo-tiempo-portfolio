@@ -3,15 +3,17 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>John Carlo Tiempo — Civil engineer &amp; software builder</title>
+    <title>
+      John Carlo Tiempo — Civil Engineer &amp; AI Automation Consultant
+    </title>
     <meta
       name="description"
-      content="From bridge drawings to AI workflows. Explore John Tiempo’s construction tools, personal software projects and experiments in commerce."
+      content="From bridge drawings to AI workflows. Explore John Tiempo’s construction tools, personal software projects and experience in automation."
     />
     <meta name="theme-color" content="#081952" />
     <link rel="icon" href="assets/mark.svg" />
-    <link rel="stylesheet" href="style.css" />
-    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="style.css?v=3" />
+    <script defer src="app.js?v=3"></script>
   </head>
   <body id="top">
     <a class="skip" href="#about">Skip to content</a>
@@ -22,26 +24,43 @@
             ><img width="42" height="35" src="assets/mark.svg" alt="" />JT</a
           >
           <nav aria-label="Main">
-            <a href="#work">Work</a><a href="#projects">Workbench</a
-            ><a href="#experience">About</a>
+            <a href="#skills">Skills</a><a href="#work">Projects</a
+            ><a href="#experience">Experience</a>
           </nav>
           <a class="contact" href="#contact">Say hello ↗︎</a>
         </header>
 
         <section class="wrap hero" id="about">
           <div class="intro">
-            <small><i></i> Civil engineer &amp; software builder</small>
+            <small><i></i> Licensed civil engineer · AI automation</small>
             <h1>
               John Carlo<br /><span class="initial">T</span>iempo<span>.</span>
             </h1>
             <p>
-              I’ve detailed bridges, estimated buildings and run a Shopify
-              store. Along the way I started writing software for the parts that
-              slowed me down.
+              I’m an assistant preconstruction manager and AI automation
+              consultant. I turn drawings into estimates, build custom CRMs and
+              connect sales bots to the tools teams already use.
             </p>
-            <a class="cta" href="#work">See my work <b>↓</b></a>
+            <div class="actions">
+              <a
+                class="cta"
+                href="https://github.com/deusmac/carlo-tiempo-portfolio/blob/main/resume/John-Carlo-Tiempo-AI-Automation-Resume.pdf"
+                >View résumé ↗︎</a
+              ><a href="#work">See projects ↓</a>
+            </div>
+            <div class="toolstrip">
+              Claude Code · n8n · Python · React · SQL
+            </div>
           </div>
           <div class="art">
+            <img
+              class="face"
+              src="assets/tiempo.webp"
+              width="880"
+              height="880"
+              fetchpriority="high"
+              alt="Illustrated portrait of John Carlo Tiempo"
+            />
             <svg
               class="bridge"
               viewBox="0 0 800 630"
@@ -2547,12 +2566,7 @@
                 font-size="19"
                 text-anchor="middle"
                 letter-spacing="2"
-              >
-                <text x="400" y="62">2 × 24.0 m</text>
-                <text x="400" y="596" font-size="17">
-                  FIG. 01 / DOUBLE-LEAF BASCULE
-                </text>
-              </g>
+              ></g>
               <g clip-path="url(#view)">
                 <g class="tug">
                   <path
@@ -2626,9 +2640,7 @@
           </div>
           <div class="rail">
             <small>Philippines · UTC +8</small>
-            <button hidden id="portal" aria-haspopup="dialog">
-              <span aria-hidden="true">✦</span> Open black hole
-            </button>
+
             <div class="controls">
               <button hidden id="replay">Replay lift</button
               ><button hidden id="pause">Pause motion</button>
@@ -2637,686 +2649,374 @@
         </section>
       </div>
       <div class="wrap">
+        <div class="metrics">
+          <div><b>8+ years</b>Engineering &amp; preconstruction</div>
+          <div><b>300+</b>Architectural projects estimated</div>
+          <div><b>15 bridges</b>Steel detailing &amp; quality checks</div>
+          <div><b>15+ clients</b>E-commerce bots &amp; automation</div>
+        </div>
+        <section id="skills">
+          <h2>What I do<span>.</span></h2>
+          <div class="skills">
+            <article>
+              <h3>Civil engineering</h3>
+              <p>
+                I review drawings and scopes, measure quantities, price Division
+                9 work and coordinate RFIs, contracts and change orders.
+              </p>
+              <div class="tools">
+                Bluebeam, AutoCAD, On-Screen Takeoff, Quick Bid, Togal AI,
+                ConstructConnect
+              </div>
+            </article>
+            <article>
+              <h3>AI & automation</h3>
+              <p>
+                I build conversational bots and connect them to CRMs. I use
+                Claude and Claude Code to develop tools, and keep human review
+                in document workflows.
+              </p>
+              <div class="tools">
+                Claude, ChatGPT, n8n, Make, Zapier, MCP, Botpress, GoHighLevel,
+                Apps Script
+              </div>
+            </article>
+            <article>
+              <h3>Software development</h3>
+              <p>
+                I build web and desktop apps, design databases and connect APIs.
+                I test imports, catch duplicates and trace records back to their
+                source.
+              </p>
+              <div class="tools">
+                TypeScript, React, Node.js, Python, FastAPI, SQL, Rust, Git,
+                Microsoft Graph
+              </div>
+            </article>
+          </div>
+        </section>
         <section id="work">
-          <small>01 &nbsp; / &nbsp; Selected work</small>
-          <h2>Things I’ve built<span>.</span></h2>
-          <div class="grid">
-            <article class="athena">
-              <figure>
-                <a href="assets/athena-demo.jpg"
-                  ><img
-                    loading="lazy"
-                    src="assets/athena-demo.webp"
-                    alt="Athena project dashboard with synthetic demo records"
-                /></a>
-                <figcaption>Actual build · Demo data · Enlarge +</figcaption>
-              </figure>
-              <small>Private client system</small>
+          <h2>Selected projects<span>.</span></h2>
+          <div class="feature">
+            <div>
+              <small>Construction CRM · Client work</small>
               <h3>Athena</h3>
+              <p>After a bid goes out, who’s following up?</p>
               <p>
-                A construction CRM for the awkward bit after “bid sent.” I built
-                one place to track follow-ups, job records and change orders.
+                I built Athena for the construction team I work with. It
+                connects intake, follow-ups and active jobs in one CRM. AI
+                assists with document review and change-order drafts, with
+                approvals left to the team.
               </p>
-              <details>
-                <summary>Project notes</summary>
-                <p>
-                  Project information, follow-ups, and active-job records need
-                  to stay connected as a small construction team takes on more
-                  work.
-                </p>
-                <p>
-                  I built a custom CRM and supporting automations around the
-                  operation I work in. That includes project intake, follow-up
-                  tracking, operational records, and AI-assisted document and
-                  change-order workflows.
-                </p>
-                <ul>
-                  <li>
-                    Start with the actual estimating and operational workflow.
-                  </li>
-                  <li>
-                    Bring the relevant records and next actions into a central
-                    application.
-                  </li>
-                  <li>
-                    Connect supporting automations while keeping review and
-                    approval distinct from drafting.
-                  </li>
-                </ul>
-                <p>
-                  Used in my current client work. Some integrations and newer
-                  features continue to evolve. Client records, financial
-                  information, and private source code are not part of this
-                  public portfolio.
-                </p>
-                <p class="stack">
-                  React · Node.js / Express · SQLite · Microsoft Graph · n8n ·
-                  MCP
-                </p>
-              </details>
-            </article>
-            <article class="barberbook">
-              <figure>
-                <img
+              <div class="tools">
+                React · Node.js · SQLite · Microsoft Graph · n8n · MCP
+              </div>
+            </div>
+            <a class="screen" href="assets/athena-demo.jpg"
+              ><img
+                src="assets/athena-demo.jpg"
+                loading="lazy"
+                width="1425"
+                height="891"
+                alt="Athena CRM dashboard with synthetic demo records, follow-ups and win rate"
+            /></a>
+          </div>
+          <div class="grid projects">
+            <article class="takeoff">
+              <a class="screen" href="assets/takeoff.svg"
+                ><img
+                  width="1000"
+                  height="620"
+                  src="assets/takeoff.svg"
                   loading="lazy"
-                  src="assets/barber.svg"
-                  alt="Striped barber pole beside an appointment ticket"
-                />
-                <figcaption>Concept illustration</figcaption>
-              </figure>
-              <small>Personal thesis</small>
-              <h3>BarberBook PH</h3>
-              <p>
-                “Same as last time” makes a terrible database field. My booking
-                app lets you choose a haircut, a barber and a time together.
-              </p>
-              <details>
-                <summary>Project notes</summary>
-                <p>
-                  Appointment planning benefits from keeping booking information
-                  and customer preferences together.
-                </p>
-                <p>
-                  I built a Laravel booking app for local barbershops in the
-                  Philippines, with haircut preferences and email notifications.
-                  There’s also an interactive prototype.
-                </p>
-                <ul>
-                  <li>Map the booking journey.</li>
-                  <li>Structure appointment and preference information.</li>
-                  <li>
-                    Prototype the interaction before expanding the application.
-                  </li>
-                </ul>
-                <p>
-                  The public site shows the booking journey. This is my thesis
-                  project.
-                </p>
-                <p class="stack">
-                  Laravel · Web application · Interactive prototype
-                </p>
-                <a href="https://github.com/deusmac/BarberbookPH"
-                  >Public repository ↗︎</a
-                >
-              </details>
-              <a class="visit" href="https://barberbookph.com/"
-                >Visit BarberBook PH ↗︎</a
-              >
-            </article>
-            <article class="pantheon">
-              <figure>
-                <img
-                  loading="lazy"
-                  src="assets/plan.svg"
-                  alt="Axonometric floor plan with a measured wall highlighted"
-                />
-                <figcaption>Concept illustration</figcaption>
-              </figure>
-              <small>In development</small>
+                  alt="Proposed takeoff view showing sample wall measurements and a drawing reference"
+              /></a>
               <h3>Pantheon Takeoff</h3>
               <p>
-                If I ask a question about a drawing, I want the sheet number
-                with the answer. That’s the idea behind my AI estimating
-                assistant.
+                I’m building a takeoff tool that connects AI answers to the
+                drawing sheet behind them. The Rust measurement engine handles
+                lengths, areas, counts and imports. I’m testing whether imported
+                quantities survive a save and reopen.
               </p>
-              <details>
-                <summary>Project notes</summary>
-                <p>
-                  Drawing sets and specifications contain important information
-                  that is time-consuming to navigate and connect.
-                </p>
-                <p>
-                  I’m developing a construction estimating application that
-                  explores document analysis, specialist AI workflows, and
-                  answers grounded in drawing references.
-                </p>
-                <ul>
-                  <li>Keep source context close to the answer.</li>
-                  <li>Use the estimating workflow to guide the product.</li>
-                  <li>
-                    Treat generated analysis as assistance for an estimator’s
-                    review.
-                  </li>
-                </ul>
-                <p>
-                  An ongoing web application project. It is separate from the
-                  related Rust OpenTakeoff engine and is not presented as fully
-                  autonomous or a finished replacement for estimating software.
-                </p>
-                <p class="stack">
-                  Next.js · TypeScript · Convex · PDF tools · Gemini
-                </p>
-              </details>
-            </article>
-            <article class="terminus">
-              <figure>
-                <a href="assets/terminus-interface.jpg"
-                  ><img
-                    loading="lazy"
-                    src="assets/terminus-interface.webp"
-                    alt="Terminus comparison matrix and reference tables with default example"
-                /></a>
-                <figcaption>
-                  Actual interface · Default example · Enlarge +
-                </figcaption>
-              </figure>
-              <small>Offline tool · Evolving</small>
-              <h3>Terminus</h3>
-              <p>
-                How tall can this metal stud go? I built an offline comparison
-                tool that keeps the manufacturer’s tables next to the
-                calculations.
-              </p>
-              <details>
-                <summary>Project notes</summary>
-                <p>
-                  Construction decisions need accessible manufacturer
-                  information and a clear distinction between published and
-                  calculated results.
-                </p>
-                <p>
-                  I built the comparison around a question I need to answer when
-                  estimating a wall. Which values came straight from a table,
-                  and which did I calculate?
-                </p>
-                <ul>
-                  <li>Keep manufacturer references visible.</li>
-                  <li>
-                    Distinguish published, calculated, and estimated
-                    information.
-                  </li>
-                  <li>
-                    Keep the workflow usable without an application server.
-                  </li>
-                </ul>
-                <p>
-                  I’m still checking the table parser and calculations. The tool
-                  is for research and estimating, not engineering approval.
-                </p>
-                <p class="stack">
-                  HTML · CSS · JavaScript · Source traceability
-                </p>
-                <a href="https://github.com/deusmac/project-terminus"
-                  >Public repository ↗︎</a
-                >
-              </details>
-            </article>
-          </div>
-        </section>
-        <section id="projects">
-          <small>02 &nbsp; / &nbsp; More projects</small>
-          <h2>On the workbench<span>.</span></h2>
-          <p>
-            Some of these started with “I’ll just write a little script.”<br />That
-            word <em>little</em> has a lot to answer for.
-          </p>
-          <div id="filters" role="group" aria-label="Filter workbench" hidden>
-            <button data-filter="all" aria-pressed="true">All</button
-            ><button data-filter="construction" aria-pressed="false">
-              Construction</button
-            ><button data-filter="automation" aria-pressed="false">
-              Automation</button
-            ><button data-filter="tools" aria-pressed="false">Utilities</button>
-          </div>
-          <div role="status" id="count"></div>
-          <details data-kind="construction">
-            <summary>
-              <strong>OpenTakeoff</strong
-              ><span>A Rust-based takeoff and project-import workbench.</span
-              ><small>In development</small>
-            </summary>
-            <div>
-              <p>
-                Takeoff tools need dependable measurements, useful document
-                handling, and consistent interpretation of imported project
-                information.
-              </p>
-              <p>
-                I’m building a related takeoff application with measurement
-                geometry, linear/area/count workflows, project imports, and
-                persistence work.
-              </p>
-              <ul>
-                <li>Compare outputs against reference cases.</li>
-                <li>Keep geometry and quantity calculations explicit.</li>
-                <li>
-                  Check the complete workflow, including saving and reopening.
-                </li>
-              </ul>
-              <p>
-                Active engineering work. Imported-project save/reopen
-                consistency and other feature gaps remain work in progress. Full
-                parity and lossless persistence are not claimed.
-              </p>
-              <p class="stack">
-                Rust · PDF rendering · Geometry · SQLite · Desktop UI
-              </p>
+              <div class="tools">
+                Next.js · TypeScript · Gemini · Convex · Rust
+              </div>
               <a href="https://github.com/deusmac/REA-OnscreenTakeoff"
-                >Public repository ↗︎</a
+                >Takeoff code ↗︎</a
               >
-            </div>
-          </details>
-          <details data-kind="automation">
-            <summary>
-              <strong>Messenger sales assistant</strong
-              ><span
-                >Conversational sales workflows on an existing chatbot
-                platform.</span
-              ><small>Client work</small>
-            </summary>
+            </article>
+            <article class="intake">
+              <a class="screen" href="assets/intake.svg"
+                ><img
+                  width="1000"
+                  height="620"
+                  src="assets/intake.svg"
+                  loading="lazy"
+                  alt="Example workflow routing an Outlook invitation through a duplicate check to Excel"
+              /></a>
+              <h3>n8n bid intake</h3>
+              <p>
+                I connected Outlook to a SharePoint workbook. The workflow
+                extracts invitation details, checks for duplicates in PostgreSQL
+                and keeps the original message attached to the record. A retry
+                shouldn’t turn one bid into two.
+              </p>
+              <div class="tools">
+                n8n · Microsoft Graph · PostgreSQL · Excel
+              </div>
+            </article>
+            <article class="argus">
+              <a class="screen" href="assets/argus.svg"
+                ><img
+                  width="1000"
+                  height="620"
+                  src="assets/argus.svg"
+                  loading="lazy"
+                  alt="Sample research workspace with confidence levels and an evidence trail"
+              /></a>
+              <h3>ARGUS</h3>
+              <p>
+                I’m building a research assistant to find contractors who may be
+                bidding on a project. It compares public sources and shows the
+                evidence behind each ranking so an estimator can decide who to
+                call.
+              </p>
+              <div class="tools">Python · FastAPI · React · SQLite · LLMs</div>
+            </article>
+            <article class="kairos">
+              <a class="screen" href="assets/kairos.svg"
+                ><img
+                  width="1000"
+                  height="620"
+                  src="assets/kairos.svg"
+                  loading="lazy"
+                  alt="Illustrative desktop view of a task list and active focus session"
+              /></a>
+              <h3>Kairos</h3>
+              <p>
+                A side project for all the things I say I’ll do after a meeting.
+                I built a desktop workspace for tasks and focus sessions, and
+                I’m working on AI-assisted note capture, transcription and sync.
+              </p>
+              <div class="tools">
+                Electron · React · Convex · AI integrations
+              </div>
+            </article>
+          </div>
+          <article class="bots">
             <div>
+              <h3>Sales bots &amp; follow-up</h3>
               <p>
-                Repeated customer questions and follow-ups can absorb a large
-                amount of a sales team’s attention.
+                I built Messenger sales flows on an existing chatbot platform,
+                then adapted the conversations for different client pages.
+                Across 15+ e-commerce clients, I’ve worked on bots, drip
+                campaigns and CRM integrations.
               </p>
-              <p>
-                I built a custom sales chatbot system on top of a proprietary
-                platform connected to Messenger. The workflow was adapted across
-                multiple members to help handle inquiries and guide interested
-                customers toward the next sales step.
-              </p>
-              <ul>
-                <li>Map the conversation to the business process.</li>
-                <li>Design inquiry handling and closing-oriented follow-up.</li>
-                <li>
-                  Adapt the experience for multiple members and their workflows.
-                </li>
-              </ul>
-              <p>
-                Work completed as part of my Digital Tycoons engagement. The
-                underlying chatbot platform and foundation model were not built
-                by me. My part was the conversation design, rollout and
-                follow-up logic.
-              </p>
-              <p class="stack">
-                Messenger · Chatbot platform · Conversation design · Workflow
-                automation
-              </p>
+              <div class="tools">
+                Messenger · Botcake · Botpress · GoHighLevel · Google Sheets
+              </div>
             </div>
-          </details>
-          <details data-kind="automation">
-            <summary>
-              <strong>ARGUS</strong
-              ><span
-                >Public-source research for construction opportunities.</span
-              ><small>Ongoing project</small>
-            </summary>
+            <div class="flow">
+              <b>Customer inquiry</b><span>↓</span
+              ><b>Bot answers &amp; captures interest</b><span>↓</span
+              ><b>CRM update &amp; follow-up</b>
+            </div>
+          </article>
+          <div class="more">
+            <a href="assets/terminus-interface.jpg"
+              ><img
+                loading="lazy"
+                src="assets/terminus-interface.webp"
+                width="840"
+                height="402"
+                alt="Terminus metal stud comparison table"
+            /></a>
             <div>
+              <h3>More engineering tools</h3>
               <p>
-                Identifying likely general contractors for an opportunity
-                involves gathering and comparing scattered public information.
+                <a href="https://github.com/deusmac/project-terminus"
+                  >Terminus ↗︎</a
+                >
+                compares metal-stud limiting heights offline and keeps
+                manufacturer references beside the calculations.
               </p>
               <p>
-                I’m building a tool for collecting public-source findings and
-                ranking likely bidding contractors, with confidence labels that
-                make uncertainty visible.
-              </p>
-              <ul>
-                <li>Collect evidence from relevant public sources.</li>
-                <li>Keep confidence and source context visible.</li>
-                <li>Organize the results into useful research records.</li>
-              </ul>
-              <p>
-                A developing research tool. Additional ingestion and knowledge
-                features remain roadmap work. A research ranking is not a
-                confirmed project award or invitation.
-              </p>
-              <p class="stack">
-                Python · FastAPI · SQLite · React · LLM integrations
+                I also built <b>DocuSlice</b> for splitting PDFs and prototyped
+                <b>eQuote</b> for importing supplier quotes. My estimating
+                benchmarks explore how to compare historical records across
+                different formats.
               </p>
             </div>
-          </details>
-          <details data-kind="tools">
-            <summary>
-              <strong>Kairos</strong
-              ><span
-                >A desktop workspace for tasks, focus, and meeting
-                context.</span
-              ><small>In development</small>
-            </summary>
-            <div>
-              <p>
-                Tasks and follow-up commitments can become separated from the
-                conversations and meetings that created them.
-              </p>
-              <p>
-                I’m experimenting with task capture, focus sessions, AI-assisted
-                brain dumps, meeting transcription, and summaries.
-              </p>
-              <ul>
-                <li>Turn unstructured notes into actionable task context.</li>
-                <li>Bring focus and follow-up into one workspace.</li>
-                <li>
-                  Work through the reliability challenges of local data and
-                  synchronization.
-                </li>
-              </ul>
-              <p>
-                Ongoing development. Synchronization and end-to-end verification
-                are continuing work; it is not presented as a fully validated
-                production service.
-              </p>
-              <p class="stack">
-                Electron · React · Local data · Convex · AI integrations
-              </p>
-            </div>
-          </details>
-          <details data-kind="tools">
-            <summary>
-              <strong>DocuSlice</strong
-              ><span>Split large documents into more manageable pieces.</span
-              ><small>Desktop project</small>
-            </summary>
-            <div>
-              <p>
-                Large documents are difficult to move through constrained review
-                and processing workflows.
-              </p>
-              <p>
-                I built a desktop utility to split large files into smaller,
-                more practical pieces.
-              </p>
-              <ul>
-                <li>
-                  Keep a focused utility around a common document problem.
-                </li>
-                <li>Use local document processing.</li>
-                <li>Package the workflow in a desktop interface.</li>
-              </ul>
-              <p>
-                I’m showing the desktop project here. I haven’t linked an
-                installer.
-              </p>
-              <p class="stack">
-                Electron · React · TypeScript · pdf-lib · JSZip
-              </p>
-            </div>
-          </details>
-          <details data-kind="construction">
-            <summary>
-              <strong>eQuote</strong
-              ><span
-                >A supplier quotation workflow with structured
-                interchange.</span
-              ><small>Partial implementation</small>
-            </summary>
-            <div>
-              <p>
-                Moving material lists to suppliers and bringing quotations back
-                into estimating tools creates repeated entry and format
-                mismatches.
-              </p>
-              <p>
-                A quotation workflow project that connects material lists,
-                supplier submissions, and importable .qbq XML output.
-              </p>
-              <ul>
-                <li>Structure the supplier input.</li>
-                <li>Validate the interchange format.</li>
-                <li>Connect the return data to the estimating workflow.</li>
-              </ul>
-              <p>
-                Partially implemented. The complete contractor interface and
-                other delivery features remain unfinished.
-              </p>
-              <p class="stack">
-                Node.js · TypeScript · Express · PostgreSQL · XML
-              </p>
-            </div>
-          </details>
-          <details data-kind="automation">
-            <summary>
-              <strong>n8n bid intake</strong
-              ><span
-                >Connect invitation emails to structured project records.</span
-              ><small>Integration project</small>
-            </summary>
-            <div>
-              <p>
-                Bid invitations arrive in email and need to become structured,
-                trackable work without repeated manual copying.
-              </p>
-              <p>
-                A bid-intake integration project connecting Outlook invitations,
-                extraction, duplicate checking, and SharePoint workbook updates.
-              </p>
-              <ul>
-                <li>Capture source messages and relevant fields.</li>
-                <li>Use stable identifiers for duplicate handling.</li>
-                <li>Trace the handoff into a structured destination.</li>
-              </ul>
-              <p>
-                The tricky part is making sure a retry doesn’t create a second
-                record. I’m still working through pagination, throttling and
-                reconciliation.
-              </p>
-              <p class="stack">
-                n8n · Microsoft Graph · PostgreSQL · SharePoint / Excel
-              </p>
-            </div>
-          </details>
-          <details data-kind="construction">
-            <summary>
-              <strong>Estimating benchmark tools</strong
-              ><span
-                >Explore historical project records as estimating
-                references.</span
-              ><small>In development</small>
-            </summary>
-            <div>
-              <p>
-                Historical project information can be difficult to compare
-                consistently across files and formats.
-              </p>
-              <p>
-                I’m exploring how to bring estimating records into one format so
-                I can compare them and trace differences back to the source.
-              </p>
-              <ul>
-                <li>Normalize the source information.</li>
-                <li>Compare like-for-like records.</li>
-                <li>Validate results against the original sources.</li>
-              </ul>
-              <p>
-                Development and real-data acceptance work continue. Private
-                employer datasets, pricing, and internal cost details are
-                excluded from this portfolio.
-              </p>
-              <p class="stack">Python · SQLite · API · Data processing</p>
-            </div>
-          </details>
+          </div>
         </section>
         <section id="experience">
-          <small>03 &nbsp; / &nbsp; About me</small>
-          <h2>Before the code<span>.</span></h2>
-          <div class="grid">
+          <h2>Experience<span>.</span></h2>
+          <div class="roles">
             <div>
+              <h3>Engineering &amp; construction</h3>
+              <div class="timeline" data-timeline="construction">
+                <article>
+                  <span>May 2026 to present</span>
+                  <div>
+                    <h3>Assistant Preconstruction Manager</h3>
+                    <p>Independent contractor / US construction client</p>
+                    <small
+                      >Direct support to the Preconstruction Director.
+                      Commercial estimating, scope review, contracts, purchase
+                      orders, change orders, and field/vendor coordination.
+                      Builds internal AI workflows and operational tools.</small
+                    >
+                  </div>
+                </article>
+                <article>
+                  <span>May 2025 to May 2026</span>
+                  <div>
+                    <h3>Commercial Estimator & Construction Admin</h3>
+                    <p>Brightline Contracting / US, remote</p>
+                    <small
+                      >Drywall, metal framing, acoustical, painting, and
+                      Division 9 work. Drawing reviews, quantity takeoffs, bid
+                      coordination, and AI-assisted project discovery.</small
+                    >
+                  </div>
+                </article>
+                <article>
+                  <span>Jul 2023 to Apr 2025</span>
+                  <div>
+                    <h3>Senior Estimator</h3>
+                    <p>EasyTrim Reveals / Canada, remote</p>
+                    <small
+                      >Takeoff review, estimating coordination, RFIs, and
+                      quality checks across US and Canadian projects. Mentored
+                      five estimators and supported coordination with sales
+                      teams.</small
+                    >
+                  </div>
+                </article>
+                <article>
+                  <span>May 2021 to Jul 2023</span>
+                  <div>
+                    <h3>Project Estimator</h3>
+                    <p>EasyTrim Reveals / Canada, remote</p>
+                    <small
+                      >Quantity surveys and BOQ/BOM development for residential,
+                      multifamily, and high-rise architectural projects across
+                      Canada and the US.</small
+                    >
+                  </div>
+                </article>
+                <article>
+                  <span>Jan 2018 to May 2021</span>
+                  <div>
+                    <h3>Structural Steel Detailer</h3>
+                    <p>JFE Techno Manila / Philippines & Japan assignment</p>
+                    <small
+                      >Fabrication documents and quality checks for 15 bridge
+                      projects. Seconded to JFE Engineering in Tsu, Japan in
+                      2019, collaborating with local and Japanese
+                      counterparts.</small
+                    >
+                  </div>
+                </article>
+              </div>
+            </div>
+            <div>
+              <h3>Automation &amp; commerce</h3>
+              <div class="timeline" data-timeline="digital">
+                <article>
+                  <span>Oct 2024 to present</span>
+                  <div>
+                    <h3>Automation Consultant</h3>
+                    <p>Freelance</p>
+                    <small
+                      >Onboarding, lead follow-up, notifications, API
+                      integrations, and operational workflows using n8n, Make,
+                      and custom scripts.</small
+                    >
+                  </div>
+                </article>
+                <article>
+                  <span>Dec 2024 to Aug 2025</span>
+                  <div>
+                    <h3>AI Technology Consultant</h3>
+                    <p>Digital Tycoons Worldwide</p>
+                    <small
+                      >Custom conversational sales workflows, chatbot rollout,
+                      and client journey automation built on an existing
+                      platform.</small
+                    >
+                  </div>
+                </article>
+                <article>
+                  <span>Jan 2023 to Nov 2024</span>
+                  <div>
+                    <h3>Chatbot & Automation Specialist</h3>
+                    <p>Freelance projects</p>
+                    <small
+                      >Chatbot and automation work for 15+ e-commerce clients,
+                      including Botcake, Botpress, GoHighLevel, and integrations
+                      with spreadsheets and CRMs.</small
+                    >
+                  </div>
+                </article>
+                <article>
+                  <span>Mar 2023 to Jan 2024</span>
+                  <div>
+                    <h3>Dropshipping Specialist</h3>
+                    <p>Self-employed</p>
+                    <small
+                      >Product sourcing, campaigns, landing pages, sales
+                      funnels, and conversion-focused customer journeys using
+                      Ladipage and Webcake.</small
+                    >
+                  </div>
+                </article>
+                <article>
+                  <span>Sep 2022 to Mar 2024</span>
+                  <div>
+                    <h3>Founder & E-commerce Store Owner</h3>
+                    <p>Nice Cache / Shopify</p>
+                    <small
+                      >Product research, customer acquisition, fulfillment, and
+                      support. Hands-on ownership of the full store
+                      operation.</small
+                    >
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+          <div class="credentials">
+            <div>
+              <b>Licensed Civil Engineer · December 2017</b>
               <p>
-                I’m John, a licensed civil engineer based in the Philippines. I
-                started with steel fabrication drawings for bridges, including
-                an assignment in Tsu, Japan. Since then I’ve estimated 300+
-                architectural projects.
-              </p>
-              <button hidden id="again">Replay the bridge lift ↑</button>
-              <p>
-                Running Nice Cache on Shopify gave me a second job description.
-                I picked products, built landing pages, ran ads and answered
-                customers. It’s why I like to follow a workflow all the way
-                through to the person who has to reply.
+                BS Civil Engineering, Technological University of the
+                Philippines, Manila · 2012–2017
               </p>
             </div>
             <div>
+              <b>ConstructConnect webinar · December 2025</b>
               <p>
-                <b>BS Civil Engineering</b><br />Technological University of the
-                Philippines, Manila · 2012–2017<br />Licensed December 2017
-              </p>
-              <p>
-                <b>ConstructConnect · December 2025</b><br />Guest speaker on
-                using AI for project discovery and takeoff in commercial
-                estimating.
+                Featured customer speaker on using AI for project discovery and
+                construction takeoff.
               </p>
             </div>
           </div>
-          <details>
-            <summary>Engineering & preconstruction</summary>
-            <div class="timeline" data-timeline="construction">
-              <article>
-                <span>May 2026 to present</span>
-                <div>
-                  <h3>Assistant Preconstruction Manager</h3>
-                  <p>Independent contractor / US construction client</p>
-                  <small
-                    >Direct support to the Preconstruction Director. Commercial
-                    estimating, scope review, contracts, purchase orders, change
-                    orders, and field/vendor coordination. Builds internal AI
-                    workflows and operational tools.</small
-                  >
-                </div>
-              </article>
-              <article>
-                <span>May 2025 to May 2026</span>
-                <div>
-                  <h3>Commercial Estimator & Construction Admin</h3>
-                  <p>Brightline Contracting / US, remote</p>
-                  <small
-                    >Drywall, metal framing, acoustical, painting, and Division
-                    9 work. Drawing reviews, quantity takeoffs, bid
-                    coordination, and AI-assisted project discovery.</small
-                  >
-                </div>
-              </article>
-              <article>
-                <span>Jul 2023 to Apr 2025</span>
-                <div>
-                  <h3>Senior Estimator</h3>
-                  <p>EasyTrim Reveals / Canada, remote</p>
-                  <small
-                    >Takeoff review, estimating coordination, RFIs, and quality
-                    checks across US and Canadian projects. Mentored five
-                    estimators and supported coordination with sales
-                    teams.</small
-                  >
-                </div>
-              </article>
-              <article>
-                <span>May 2021 to Jul 2023</span>
-                <div>
-                  <h3>Project Estimator</h3>
-                  <p>EasyTrim Reveals / Canada, remote</p>
-                  <small
-                    >Quantity surveys and BOQ/BOM development for residential,
-                    multifamily, and high-rise architectural projects across
-                    Canada and the US.</small
-                  >
-                </div>
-              </article>
-              <article>
-                <span>Jan 2018 to May 2021</span>
-                <div>
-                  <h3>Structural Steel Detailer</h3>
-                  <p>JFE Techno Manila / Philippines & Japan assignment</p>
-                  <small
-                    >Fabrication documents and quality checks for 15 bridge
-                    projects. Seconded to JFE Engineering in Tsu, Japan in 2019,
-                    collaborating with local and Japanese counterparts.</small
-                  >
-                </div>
-              </article>
-            </div>
-          </details>
-          <details>
-            <summary>Automation & commerce</summary>
-            <div class="timeline" data-timeline="digital">
-              <article>
-                <span>Oct 2024 to present</span>
-                <div>
-                  <h3>Automation Consultant</h3>
-                  <p>Freelance</p>
-                  <small
-                    >Onboarding, lead follow-up, notifications, API
-                    integrations, and operational workflows using n8n, Make, and
-                    custom scripts.</small
-                  >
-                </div>
-              </article>
-              <article>
-                <span>Dec 2024 to Aug 2025</span>
-                <div>
-                  <h3>AI Technology Consultant</h3>
-                  <p>Digital Tycoons Worldwide</p>
-                  <small
-                    >Custom conversational sales workflows, chatbot rollout, and
-                    client journey automation built on an existing
-                    platform.</small
-                  >
-                </div>
-              </article>
-              <article>
-                <span>From Jan 2023</span>
-                <div>
-                  <h3>Chatbot & Automation Specialist</h3>
-                  <p>Freelance projects</p>
-                  <small
-                    >Chatbot and automation work for 15+ e-commerce clients,
-                    including Botcake, Botpress, GoHighLevel, and integrations
-                    with spreadsheets and CRMs.</small
-                  >
-                </div>
-              </article>
-              <article>
-                <span>Mar 2023 to Jan 2024</span>
-                <div>
-                  <h3>Dropshipping Specialist</h3>
-                  <p>Self-employed</p>
-                  <small
-                    >Product sourcing, campaigns, landing pages, sales funnels,
-                    and conversion-focused customer journeys using Ladipage and
-                    Webcake.</small
-                  >
-                </div>
-              </article>
-              <article>
-                <span>Sep 2022 to Mar 2024</span>
-                <div>
-                  <h3>Founder & E-commerce Store Owner</h3>
-                  <p>Nice Cache / Shopify</p>
-                  <small
-                    >Product research, customer acquisition, fulfillment, and
-                    support. Hands-on ownership of the full store
-                    operation.</small
-                  >
-                </div>
-              </article>
-            </div>
-          </details>
-          <details>
-            <summary>Tools I work with</summary>
-            <p>
-              <b>Drawings &amp; estimating</b><br />On-Screen Takeoff, Quick
-              Bid, Togal AI, ConstructConnect, Bluebeam and AutoCAD
-            </p>
-            <p>
-              <b>Code &amp; workflows</b><br />n8n, Make, JavaScript, Python,
-              SQL, React, Claude Code and Microsoft 365
-            </p>
-            <p>
-              <b>Commerce &amp; customer support</b><br />Shopify, Facebook Ads,
-              GoHighLevel, Botpress, Botcake, Ladipage, Excel and Google Sheets
-            </p>
-          </details>
-          <p>Freelance and store work overlapped with my engineering roles.</p>
         </section>
       </div>
     </main>
     <footer class="night" id="contact">
       <div class="wrap">
-        <small>04 &nbsp; / &nbsp; Contact</small>
-        <h2>What keeps slowing<br />you down<span>?</span></h2>
-        <a class="email" href="mailto:engr.jctiempo@gmail.com"
-          >engr.jctiempo@gmail.com ↗︎</a
-        >
-        <button hidden id="copy">Copy email</button
-        ><span role="status" id="message"></span>
+        <canvas aria-hidden="true"></canvas>
+        <div class="contactText">
+          <small>Philippines · UTC +8</small>
+          <h2>Let’s build<br />something<span>.</span></h2>
+          <a class="email" href="mailto:engr.jctiempo@gmail.com"
+            >engr.jctiempo@gmail.com ↗︎</a
+          >
+          <button hidden id="copy">Copy email</button
+          ><span role="status" id="message"></span>
+        </div>
         <div class="links">
           <a
             href="https://github.com/deusmac/carlo-tiempo-portfolio/blob/main/resume/John-Carlo-Tiempo-AI-Automation-Resume.pdf"
@@ -3333,23 +3033,10 @@
             target="_blank"
             rel="noopener noreferrer"
             >LinkedIn ↗︎</a
+          ><button hidden id="hold">Pause motion</button
           ><a href="#top">Back to top ↑</a>
         </div>
       </div>
     </footer>
-    <dialog id="hole" aria-labelledby="holeTitle">
-      <canvas aria-hidden="true"></canvas>
-      <div class="topbar">
-        <small>After hours / 01</small
-        ><button id="closeHole" autofocus>Close ×</button>
-      </div>
-      <div class="holeCaption">
-        <div>
-          <h2 id="holeTitle">Black hole<span>.</span></h2>
-          <p>Found where all my free time went.</p>
-        </div>
-        <button id="hold">Pause motion</button>
-      </div>
-    </dialog>
   </body>
 </html>

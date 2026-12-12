@@ -1,31 +1,18 @@
-const filters = document.querySelector("#filters");
-const rows = [...document.querySelectorAll("[data-kind]")];
-filters.hidden = false;
-filters.addEventListener("click", (event) => {
-  const key = event.target.dataset.filter;
-  if (!key) return;
-  for (const button of filters.children) {
-    button.setAttribute("aria-pressed", button === event.target);
-  }
-  for (const row of rows) {
-    row.hidden = key !== "all" && row.dataset.kind !== key;
-  }
-  document.querySelector("#count").textContent =
-    rows.filter((row) => !row.hidden).length + " projects";
-});
-
 const motion = matchMedia("(prefers-reduced-motion: reduce)");
 const pause = document.querySelector("#pause");
 const bridge = document.querySelector(".bridge");
-const again = document.querySelector("#again");
+const hold = document.querySelector("#hold");
 const replay = document.querySelector("#replay");
 let paused = false;
 function updateMotion() {
-  again.hidden = pause.hidden = replay.hidden = motion.matches;
-  again.disabled = replay.disabled = paused;
+  hold.hidden = pause.hidden = replay.hidden = motion.matches;
+  replay.disabled = paused;
   document.documentElement.classList.toggle("paused", paused || motion.matches);
   bridge.classList.toggle("running", !motion.matches);
-  pause.textContent = paused ? "Resume motion" : "Pause motion";
+  hold.textContent = pause.textContent = paused
+    ? "Resume motion"
+    : "Pause motion";
+  renderHole();
 }
 pause.onclick = () => {
   paused = !paused;
@@ -36,16 +23,7 @@ replay.onclick = () => {
     animation.currentTime = 0;
   }
 };
-again.onclick = () => {
-  document
-    .querySelector(".art")
-    .scrollIntoView({ block: "center", behavior: "instant" });
-  replay.focus({ preventScroll: true });
-  replay.click();
-};
-motion.addEventListener("change", updateMotion);
-updateMotion();
-
+hold.onclick = () => pause.click();
 const copy = document.querySelector("#copy");
 copy.hidden = !navigator.clipboard;
 copy.onclick = async () => {
@@ -61,15 +39,12 @@ copy.onclick = async () => {
 };
 
 // An illustrated lens, with a direct disk and two bent images of its far side.
-const portal = document.querySelector("#portal");
-const hole = document.querySelector("#hole");
-const hold = document.querySelector("#hold");
-const canvas = hole.querySelector("canvas");
+const canvas = document.querySelector("footer canvas");
+let visible = false;
 const pen = canvas.getContext("2d");
 let frame,
   previous,
-  time = 0,
-  frozen = false;
+  time = 1;
 let stars, streams;
 function seedSky() {
   stars = Array.from({ length: 1600 }, () => [
@@ -96,12 +71,12 @@ function halo(radius, color) {
   pen.fillRect(-radius, -radius, 2 * radius, 2 * radius);
 }
 function paint(now) {
-  const still = motion.matches || frozen;
+  const still = motion.matches || paused;
   if (!still && previous) time += Math.min(55, now - previous) / 1000;
   previous = now;
   const w = canvas.width,
     h = canvas.height;
-  const scale = Math.min(w / 5.8, h / 4.9);
+  const scale = Math.min(w / 5.7, h / 3.9);
   const zoom = motion.matches ? 1 : 1 - 0.65 * Math.exp(-time * 4);
   pen.setTransform(1, 0, 0, 1, 0, 0);
   pen.fillStyle = "#01020b";
@@ -175,39 +150,21 @@ function paint(now) {
   pen.restore();
   if (!still) frame = requestAnimationFrame(paint);
 }
+
 function renderHole() {
   cancelAnimationFrame(frame);
-  if (!hole.open) return;
-  hold.hidden = motion.matches;
-  hold.textContent = frozen ? "Resume motion" : "Pause motion";
-  const ratio = Math.min(
-    devicePixelRatio,
-    1650 / Math.max(innerWidth, innerHeight),
-  );
-  canvas.width = Math.round(innerWidth * ratio);
-  canvas.height = Math.round(innerHeight * ratio);
+  if (!visible || !pen) return;
+  if (!stars) seedSky();
+  const ratio = Math.min(devicePixelRatio, 1.6);
+  canvas.width = canvas.clientWidth * ratio;
+  canvas.height = canvas.clientHeight * ratio;
   previous = 0;
   paint(performance.now());
 }
-portal.hidden = false;
-portal.onclick = () => {
-  if (!stars) seedSky();
-  frozen = paused;
-  time = paused ? 2 : 0;
-  hole.showModal();
-  bridge.classList.add("covered");
+new IntersectionObserver(([entry]) => {
+  visible = entry.isIntersecting;
   renderHole();
-};
-hold.onclick = () => {
-  frozen = !frozen;
-  renderHole();
-};
-document.querySelector("#closeHole").onclick = () => hole.close();
-hole.onclose = () => {
-  bridge.classList.remove("covered");
-  cancelAnimationFrame(frame);
-  updateMotion();
-  portal.focus({ preventScroll: true });
-};
+}).observe(canvas);
 window.addEventListener("resize", renderHole);
-motion.addEventListener("change", renderHole);
+motion.addEventListener("change", updateMotion);
+updateMotion();
