@@ -549,30 +549,49 @@ h1 {
   aspect-ratio: auto;
   display: flex;
   justify-content: center;
-  align-items: flex-end;
+  align-items: center;
   overflow: hidden;
 }
-.face {
-  height: 82%;
-  width: auto;
-  max-width: 100%;
-  object-fit: contain;
-  object-position: center top;
-  position: absolute;
-  top: 5%;
-  mask-image: linear-gradient(black 63%, transparent 99%);
+.art .bridge {
+  width: 100%;
+  max-height: 100%;
 }
-.bridge {
-  position: absolute;
-  bottom: -16%;
-  width: 94%;
-  max-height: 83%;
-  mask-image: linear-gradient(
-    transparent 5%,
-    #000 34%,
-    black 84%,
-    transparent 95%
-  );
+.identity {
+  display: block;
+  color: var(--gold);
+  font-size: clamp(21px, 2vw, 32px);
+  letter-spacing: -.045em;
+  line-height: 1.18;
+}
+#about {
+  display: grid;
+  grid-template-columns: 36fr 58fr;
+  gap: 6%;
+  align-items: center;
+}
+.portrait {
+  background: url(assets/sky.svg) center/cover, radial-gradient(ellipse at 45% 68%, #78dfff, #2459d9 55%, #0a235e);
+  border-radius: 18px;
+  overflow: hidden;
+  padding-top: 7%;
+}
+.face {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.story h2 { margin: 10px 0 24px; }
+.story p { margin: 14px 0 0; }
+.story em { color: var(--blue); font-weight: 600; }
+@media (max-width: 740px) {
+  #about { grid-template-columns: 1fr; gap: 22px; }
+  .portrait { width: min(100%, 340px); justify-self: center; }
+  .story h2 { margin-bottom: 16px; }
+}
+@media (max-width: 540px) {
+  header.wrap { flex-wrap: wrap; height: auto; padding: 12px 0 6px; }
+  header.wrap nav { order: 3; width: 100%; justify-content: space-between; gap: 4px; }
+  header.wrap nav a { display: block; padding: 12px 0 7px; }
 }
 .metrics {
   grid-template-columns: repeat(4, 1fr);
@@ -770,12 +789,7 @@ footer canvas {
   .art {
     bottom: 90px;
   }
-  .face {
-    top: 13%;
-  }
-  .bridge {
-    bottom: -6%;
-  }
+
   nav {
     gap: 20px;
   }
@@ -815,19 +829,11 @@ footer canvas {
     transform: translateX(-50%);
     width: min(111%, 500px);
     height: auto;
-    aspect-ratio: 1.14;
+    aspect-ratio: 1.42;
     bottom: auto;
-    margin: 22px 0 0;
+    margin: 0;
   }
-  .face {
-    top: 0;
-    height: 87%;
-  }
-  .bridge {
-    bottom: -16%;
-    max-height: 84%;
-    width: 100%;
-  }
+
   .rail {
     height: auto;
     padding: 8px 0;
