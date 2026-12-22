@@ -7,23 +7,26 @@ API keys or third-party scripts are needed.
 
 ## Portfolio media
 
-- Every demo uses invented people, companies, jobs and amounts. Athena, ARGUS
+- Every demo uses invented people, companies, jobs and amounts. Athena, Argus
   and Kairos run their real interface code on throwaway sample data.
 - Athena is recorded from the CRM on a temporary database. The estimator opens
   an overdue bid and logs a call.
-- ARGUS is recorded from its portable page. The search step is replaced with a
+- Argus is recorded from its portable page. The search step is replaced with a
   prepared sample report and shortened, and the video says so.
 - Kairos is recorded from the desktop app in its Solo theme. A meeting action
   item becomes a task and moves in the priority matrix.
-- Pantheon is recorded from the desktop app on its Studio 01 practice sheet.
-  The app calculates the quantities from points traced on screen.
+- Pantheon is recorded from the desktop app on an invented two-sheet drawing
+  and one-page spec. Gaia Highlight, the tag search and the material check all
+  run locally with no AI model selected, so no model answers appear.
+- The Rex and Project Apollo videos are animations with invented content. They
+  explain how each system works and aren't screen recordings.
 - Terminus is a 16-second edited demo captured from the offline tool. The wall
   changes from 14 to 16 feet and the reference table opens for the selected
   row. The demo illustrates the workflow and provides no engineering approval.
 - Each MP4 has a matching WebVTT file and a full-size poster. Native controls
   work without JavaScript. The page requests no video bytes before playback
   in browsers that honor `preload="none"`. Serve video byte ranges for seeking.
-- The n8n intake visual is an illustration, labelled as one. Never include
+- The n8n intake visual is a drawn diagram. Never include
   client records, production drawings or internal links in screenshots.
 - assets/share.jpg is the 1200 by 630 link preview, made from the hero art.
 - The portrait is an AI-assisted illustration based on John's photo. Space

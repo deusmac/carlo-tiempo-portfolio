@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" font-family="'Courier New',monospace" font-weight="700" text-anchor="middle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 10 960 440" font-family="'Courier New',monospace" font-weight="700" text-anchor="middle">
 <defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8fcdff" stroke-opacity=".1"/></pattern>
 <radialGradient id="b" cx=".5" cy=".5" r=".7"><stop stop-color="#0b3a86"/><stop offset="1" stop-color="#050e20"/></radialGradient>
 <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#ffce69"/></marker></defs>
@@ -10,4 +10,4 @@
 <g fill="#fff" font-size="19"><text x="124" y="254">Outlook</text><text x="354" y="254">Extract</text><text x="590" y="252">Seen</text><text x="590" y="273">before?</text><text x="822" y="150">New row</text><text x="822" y="338">Skip</text></g>
 <g fill="#b2c8e6" font-size="15"><text x="124" y="278">invitation</text><text x="354" y="278">bid details</text><text x="822" y="174">message attached</text><text x="822" y="364">already logged</text></g>
 <g font-size="17"><text x="664" y="112" fill="#ffce69">NO</text><text x="664" y="362" fill="#b2c8e6">YES</text></g>
-<g stroke="#8fcdff" stroke-opacity=".6"><path d="M40 440H920M40 432v16M920 432v16"/></g><text x="480" y="468" fill="#b2c8e6" font-size="15" letter-spacing="3">ONE INVITATION, ONE RECORD</text></svg>
+</svg>

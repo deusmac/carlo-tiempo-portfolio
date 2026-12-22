@@ -715,9 +715,8 @@ footer {overflow:hidden}
 }
 @media(max-width:740px){
   .identity {font-size:clamp(15px,4.35vw,20px)}
-  .annotations {font-size:20px}
 }
-:is(#athena,#pantheon,#argus,#kairos) video {aspect-ratio:8/5}
+:is(#athena,#pantheon,#team,#apollo,#argus,#kairos) video {aspect-ratio:8/5}
 #work:focus {outline:none}
 .arrow {display:inline-block;vertical-align:-.12em;width:1em;height:1em}
 #replay svg {display:block}
@@ -731,7 +730,6 @@ footer {overflow:hidden}
 @media(max-width:740px){
   .intro p {text-wrap:pretty}
 }
-#pantheon details {margin-top:24px}
 
 /* The intake diagram keeps the night palette on the paper section. */
 .intake {display:grid;grid-template-columns:36fr 60fr;gap:4%;align-items:center}

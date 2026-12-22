@@ -14,7 +14,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="John Carlo Tiempo" />
     <meta property="og:title" content="John Carlo Tiempo | Civil Engineer &amp; AI Automation Consultant" />
-    <meta property="og:description" content="A licensed civil engineer who builds construction software. See the CRM, takeoff, research and task apps, each with a short demo." />
+    <meta property="og:description" content="A licensed civil engineer who builds construction software. See the AI estimating assistant, the CRM, the agent team and more, each with a short demo." />
     <meta property="og:url" content="https://deusmac.github.io/carlo-tiempo-portfolio/" />
     <meta property="og:image" content="https://deusmac.github.io/carlo-tiempo-portfolio/assets/share.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -23,8 +23,8 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#040e23" />
     <link rel="icon" href="assets/mark.svg" />
-    <link rel="stylesheet" href="style.css?v=5" />
-    <script defer src="app.js?v=5"></script>
+    <link rel="stylesheet" href="style.css?v=6" />
+    <script defer src="app.js?v=6"></script>
   </head>
   <body id="top">
     <a class="skip" href="#work">Skip to projects</a>
@@ -2552,15 +2552,10 @@
                 <path d="M135 75A265 265 0 0 1 400 340A265 265 0 0 1 665 75" stroke-dasharray="4 6"/>
                 <circle cx="135" cy="340" r="74" stroke-dasharray="2 6"/>
                 <circle cx="665" cy="340" r="74" stroke-dasharray="2 6"/>
-                <path d="M135 570v26m0 -13H665m0 -13v26m-537 -6l14 -14m516 14l14 -14" />
-
                 <path
                   stroke-dasharray="7 7"
                   opacity=".6"
-                  d="M135 38V544M665 38V544M400 85V165M400 293V501M0 340H800"
-                />
-                <path
-                  d="M135 55H310M490 55H665M128 62l14-14m516 14 14-14M135 42v26M665 42v26"
+                  d="M135 75V544M665 75V544M400 85V165M400 293V501M0 340H800"
                 />
                 <path d="M135 340H665" opacity=".7" stroke-dasharray="4 5" />
                 <path
@@ -2568,10 +2563,6 @@
                   opacity=".55"
                   stroke-dasharray="4 6"
                 />
-              </g>
-              <g class="annotations" fill="#b4dfff" font-family="monospace" font-size="15" text-anchor="middle" letter-spacing="2">
-                <text x="400" y="61">BASCULE</text>
-                <text x="400" y="614">FIG. 01  /  ELEVATION</text>
               </g>
               <g class="span" clip-path="url(#view)">
                 <g class="tug">
@@ -2674,7 +2665,7 @@
                 <a href="assets/athena.mp4">Open Athena demo</a>
               </video>
               <figcaption id="athena-caption">
-                <span>Sample data · 16s</span>
+                <span>Sample data</span>
                 <a href="assets/athena-poster.jpg">Full screenshot <svg class="arrow" width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4H16V15" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
               </figcaption>
             </figure>
@@ -2682,14 +2673,11 @@
           </div>
           <article id="pantheon" class="feature">
             <div class="description">
-              <small>02 &nbsp;/&nbsp; Construction estimating</small>
+              <small>02 &nbsp;/&nbsp; AI estimating assistant</small>
               <h3>Pantheon Takeoff</h3>
-              <p>I’m building a bid workspace where estimators can trace quantities back to a drawing. Here I trace a practice room and get 64 feet of wall and 240 square feet of floor.</p>
-              <div class="tools">Rust · egui</div>
-              <details>
-                <summary>How I check the measurements</summary>
-                <p>I calibrate the sheet against the 20-foot reference. The studio is 20 by 12 feet, so I expect 240 square feet of flooring and 64 feet of inside perimeter.</p>
-              </details>
+              <p>I’m building an AI assistant for estimators, with a team of gods to guide the takeoff. Gaia reads the drawing set and highlights the notes that matter. Athena checks scope, Hephaestus automates the takeoff and Hermes carries the open questions.</p>
+              <p>Here Gaia picks up the notes on a plan. The drawings are then checked against the spec, which turns up a finish that doesn’t match and two items missing from the takeoff. The estimator makes the final call.</p>
+              <div class="tools">Rust · egui · Local or cloud AI models · MCP</div>
               <button hidden class="play" aria-controls="pantheon-tour">Play demo</button>
             </div>
             <figure>
@@ -2699,14 +2687,56 @@
                 <a href="assets/pantheon.mp4">Open Pantheon Takeoff demo</a>
               </video>
               <figcaption id="pantheon-caption">
-                <span>Practice plan · 14s</span>
+                <span>Sample data</span>
                 <a href="assets/pantheon-poster.jpg">Full screenshot <svg class="arrow" width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4H16V15" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+              </figcaption>
+            </figure>
+          </article>
+          <article id="team" class="feature">
+            <div class="description">
+              <small>03 &nbsp;/&nbsp; AI agents</small>
+              <h3>Rex &amp; the AI team</h3>
+              <p>More than ten AI agents help me with construction work. Rex is my personal assistant and chief of staff. I tell him what I need, and he hands it to the right specialist.</p>
+              <p>One watches for bid invitations. Others check scope, research contractors, draft follow-ups or turn meetings into tasks. MCP connects them to my apps and documents, so they can pass work to each other. I approve what goes out.</p>
+              <div class="tools">OpenMausBot · MCP · 10+ agents</div>
+              <button hidden class="play" aria-controls="team-tour">Play demo</button>
+            </div>
+            <figure>
+              <video id="team-tour" width="1280" height="800" muted playsinline controls preload="none"
+                aria-label="Rex and the AI team animation" aria-describedby="team-caption" poster="assets/team-poster.jpg" src="assets/team.mp4">
+                <track kind="captions" label="English" srclang="en" src="assets/team.vtt" />
+                <a href="assets/team.mp4">Open Rex and the AI team animation</a>
+              </video>
+              <figcaption id="team-caption">
+                <span>Animated example · sample data</span>
+                <a href="assets/team-poster.jpg">Full picture <svg class="arrow" width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4H16V15" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+              </figcaption>
+            </figure>
+          </article>
+          <article id="apollo" class="feature">
+            <div class="description">
+              <small>04 &nbsp;/&nbsp; Company memory · in progress</small>
+              <h3>Project Apollo</h3>
+              <p>A second brain for a construction business. I’m building one place for project archives, historical data and past figures, so the team can ask a question and get to the answer faster.</p>
+              <p>I’m pairing document retrieval with a knowledge graph made in Graphify. It follows an approach Andrej Karpathy has described: drop in the raw files and let AI keep the knowledge base organized. The plan is to run it all locally.</p>
+              <div class="tools">RAG · Graphify · Knowledge graph · Local AI</div>
+              <button hidden class="play" aria-controls="apollo-tour">Play demo</button>
+            </div>
+            <figure>
+              <video id="apollo-tour" width="1280" height="800" muted playsinline controls preload="none"
+                aria-label="Project Apollo animation" aria-describedby="apollo-caption" poster="assets/apollo-poster.jpg" src="assets/apollo.mp4">
+                <track kind="captions" label="English" srclang="en" src="assets/apollo.vtt" />
+                <a href="assets/apollo.mp4">Open Project Apollo animation</a>
+              </video>
+              <figcaption id="apollo-caption">
+                <span>Animated example · sample data</span>
+                <a href="assets/apollo-poster.jpg">Full picture <svg class="arrow" width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4H16V15" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
               </figcaption>
             </figure>
           </article>
           <article id="terminus" class="feature">
             <div class="description">
-              <small>03 &nbsp;/&nbsp; Engineering tools</small>
+              <small>05 &nbsp;/&nbsp; Engineering tools</small>
               <h3>Terminus</h3>
               <p>I built an offline tool to compare metal stud limiting heights. Watch the selection change as the wall goes from 14 to 16 feet, then check the manufacturer’s table beside it.</p>
               <div class="tools"><a href="https://github.com/deusmac/project-terminus">View source <svg class="arrow" width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4H16V15" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
@@ -2719,34 +2749,34 @@
                 <a href="assets/terminus.mp4">Open Terminus demo</a>
               </video>
               <figcaption id="terminus-caption">
-                <span>Workflow demo · 16s</span>
+                <span>Workflow demo</span>
                 <a href="assets/terminus-poster.jpg">Full screenshot <svg class="arrow" width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4H16V15" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
               </figcaption>
             </figure>
           </article>
           <article id="argus" class="feature">
             <div class="description">
-              <small>04 &nbsp;/&nbsp; Contractor research</small>
-              <h3>ARGUS</h3>
-              <p>One contractor invites you to bid, but others are chasing the same project. I’m building ARGUS to find them. It compares public sources, ranks who is likely bidding and shows the evidence, so an estimator can decide who to call.</p>
+              <small>06 &nbsp;/&nbsp; Contractor research</small>
+              <h3>Argus</h3>
+              <p>One contractor invites you to bid, but others are chasing the same project. I’m building Argus to find them. It compares public sources, ranks who is likely bidding and shows the evidence, so an estimator can decide who to call.</p>
               <div class="tools">Python · FastAPI · React · SQLite · LLMs</div>
               <button hidden class="play" aria-controls="argus-tour">Play demo</button>
             </div>
             <figure>
               <video id="argus-tour" width="1280" height="800" muted playsinline controls preload="none"
-                aria-label="ARGUS workflow demo" aria-describedby="argus-caption" poster="assets/argus-poster.jpg" src="assets/argus.mp4">
+                aria-label="Argus workflow demo" aria-describedby="argus-caption" poster="assets/argus-poster.jpg" src="assets/argus.mp4">
                 <track kind="captions" label="English" srclang="en" src="assets/argus.vtt" />
-                <a href="assets/argus.mp4">Open ARGUS demo</a>
+                <a href="assets/argus.mp4">Open Argus demo</a>
               </video>
               <figcaption id="argus-caption">
-                <span>Sample data · search sped up · 16s</span>
+                <span>Sample data · search sped up</span>
                 <a href="assets/argus-poster.jpg">Full screenshot <svg class="arrow" width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4H16V15" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
               </figcaption>
             </figure>
           </article>
           <article id="kairos" class="feature">
             <div class="description">
-              <small>05 &nbsp;/&nbsp; Desktop workspace</small>
+              <small>07 &nbsp;/&nbsp; Desktop workspace</small>
               <h3>Kairos</h3>
               <p>For all the things I say I’ll do after a meeting. Kairos keeps tasks, focus sessions and meeting notes in one window. Here an action item from a meeting becomes a task, then finds its place in the priority matrix.</p>
               <div class="tools">Electron · React · Convex · AI integrations</div>
@@ -2759,7 +2789,7 @@
                 <a href="assets/kairos.mp4">Open Kairos demo</a>
               </video>
               <figcaption id="kairos-caption">
-                <span>Sample data · 16s</span>
+                <span>Sample data</span>
                 <a href="assets/kairos-poster.jpg">Full screenshot <svg class="arrow" width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4H16V15" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
               </figcaption>
             </figure>
@@ -2778,9 +2808,8 @@
               <div class="tools">n8n · Microsoft Graph · PostgreSQL · Excel</div>
             </div>
             <figure>
-              <img src="assets/intake.svg" width="960" height="520" loading="lazy"
+              <img src="assets/intake.svg" width="960" height="440" loading="lazy"
                 alt="Diagram of the bid intake workflow. An Outlook invitation has its details extracted, then PostgreSQL is checked for a match. A new bid becomes a workbook row with the original message attached. A repeat is skipped." />
-              <figcaption><span>Illustration of the workflow</span></figcaption>
             </figure>
           </article>
           <article class="bots">
@@ -2869,8 +2898,9 @@
             <h2 id="off-title">About me<span>.</span></h2>
             <p>I started with bridges. I got my civil engineering license in December 2017 and went straight into structural steel, detailing and checking 15 bridge projects. One assignment took me to JFE Engineering in Tsu, Japan. Every piece had to fit before anyone cut it.</p>
             <p>Then I learned to price what I could draw. I’ve since estimated more than 300 architectural projects in Canada and the US, from exterior cladding to commercial interiors, all from my desk in the Philippines.</p>
-            <p>Estimating is also where I started building software. The same work kept coming back: chasing bids, retyping invitations, recounting drawings. So I built a tool for each one. Athena follows the bids. Pantheon measures the drawings. ARGUS looks for who else is bidding. Kairos keeps track of what I promised. I’m their first user, so I hear about every flaw right away.</p>
-            <p>I named my CRM after a goddess, and I have a particular fondness for <em>deus ex machina</em>, “god from the machine.” On the Greek stage, a crane lowered a god into the scene to solve the unsolvable. I like the god. As an engineer, I like that somebody had to build the crane.</p>
+            <p>Estimating is also where I started building software. The same work kept coming back: chasing bids, retyping invitations, rereading specs. So I built a tool for each one. Athena follows the bids. Pantheon guides the estimate, with Gaia reading the drawings. Argus looks for who else is bidding. Kairos keeps track of what I promised.</p>
+            <p>Then I gave them company. Rex runs a team of more than ten AI agents and keeps my day in order. Project Apollo is next, a second brain so a business never has to relearn what it already knows. I’m the first user of everything I build, so I hear about every flaw right away.</p>
+            <p>You may have noticed the names. I have a particular fondness for <em>deus ex machina</em>, “god from the machine.” On the Greek stage, a crane lowered a god into the scene to solve the unsolvable. I like the god. As an engineer, I like that somebody had to build the crane.</p>
             <p>Away from the desk, I play badminton, listen to Linkin Park and get friends together for Valorant or GTA on my PS5. Give me a free evening and I’ll spend it reading about space or Greek mythology.</p>
           </div>
         </section>
