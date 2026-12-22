@@ -149,7 +149,7 @@ li {
   width: 100%;
   overflow: visible;
 }
-/* Freeze the bridge open for the tug on mobile and without script. */
+/* Hold the bridge open for the tug with reduced motion and without script. */
 .bridge:not(.running) .truck {display:none}
 .bridge:not(.running) .tug {transform:translateX(400px)}
 .bridge:not(.running) :is(.lift, .driver) {transform:rotate(-44deg)}

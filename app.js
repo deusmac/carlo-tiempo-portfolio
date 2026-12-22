@@ -68,10 +68,10 @@ function layout() {
 }
 function updateMotion() {
   hold.hidden = pause.hidden = motion.matches;
-  replay.hidden = motion.matches || compact.matches;
+  replay.hidden = motion.matches;
   replay.disabled = paused;
   root.classList.toggle("paused", paused || motion.matches);
-  bridge.classList.toggle("running", !motion.matches && !compact.matches);
+  bridge.classList.toggle("running", !motion.matches);
   hold.textContent = pause.textContent = paused ? "Resume motion" : "Pause motion";
   layout();
   renderHole();
