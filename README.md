@@ -1,10 +1,42 @@
 # John Carlo Tiempo
 
-The repository root is the static site. Serve the parent directory with
-`python -m http.server 8000` and open `/carlo-tiempo-portfolio/`. No build step or keys.
+The repository root is a static portfolio with relative media paths. From the
+parent directory, run `python -m http.server 8000` and visit
+`/carlo-tiempo-portfolio/` (or the name of your checkout). No build step,
+API keys or third-party scripts are needed.
 
-- Edit visible projects, skills, employment and links in index.html. Keep media paths relative.
-- assets/tiempo.webp is an AI-assisted editorial illustration based on John's portrait. The drawbridge is inline SVG. Its 28 and 16 tooth gears rotate in opposite directions.
-- Athena and Terminus use public demo screenshots. The takeoff, intake, ARGUS and Kairos SVGs are interface illustrations with synthetic examples based on project descriptions. Replace them with cleared demo images as available. Update links and alt text together.
-- Space Grotesk is served locally under assets/OFL.txt.
-- app.js runs the bridge controls and the contact section's canvas effect. Test Pause, Replay, keyboard navigation, reduced motion, and the no-JavaScript page on narrow screens.
+## Portfolio media
+
+- Every demo uses invented people, companies, jobs and amounts. Athena, ARGUS
+  and Kairos run their real interface code on throwaway sample data.
+- Athena is recorded from the CRM on a temporary database. The estimator opens
+  an overdue bid and logs a call.
+- ARGUS is recorded from its portable page. The search step is replaced with a
+  prepared sample report and shortened, and the video says so.
+- Kairos is recorded from the desktop app in its Solo theme. A meeting action
+  item becomes a task and moves in the priority matrix.
+- Pantheon is recorded from the desktop app on its Studio 01 practice sheet.
+  The app calculates the quantities from points traced on screen.
+- Terminus is a 16-second edited demo captured from the offline tool. The wall
+  changes from 14 to 16 feet and the reference table opens for the selected
+  row. The demo illustrates the workflow and provides no engineering approval.
+- Each MP4 has a matching WebVTT file and a full-size poster. Native controls
+  work without JavaScript. The page requests no video bytes before playback
+  in browsers that honor `preload="none"`. Serve video byte ranges for seeking.
+- The n8n intake visual is an illustration, labelled as one. Never include
+  client records, production drawings or internal links in screenshots.
+- assets/share.jpg is the 1200 by 630 link preview, made from the hero art.
+- The portrait is an AI-assisted illustration based on John's photo. Space
+  Grotesk is served locally under assets/OFL.txt.
+
+## Motion and checks
+
+The inline SVG bridge has counter-rotating 28- and 16-tooth gears. The desktop
+camera tracks native scrolling for one screen height when the layout fits.
+Compact and reduced-motion layouts skip the camera. Pause motion also stops
+the contact canvas. The demo videos always require a deliberate play action.
+
+After editing index.html, style.css or app.js, check Projects and the résumé
+at desktop and 375px widths. Use Tab and Enter to skip directly to the gallery,
+play and pause each demo, enable English captions and open the full screenshots.
+Repeat with JavaScript disabled and with reduced motion enabled.

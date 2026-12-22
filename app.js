@@ -1,29 +1,128 @@
 const motion = matchMedia("(prefers-reduced-motion: reduce)");
+const compact = matchMedia("(max-width: 740px)");
 const pause = document.querySelector("#pause");
 const bridge = document.querySelector(".bridge");
 const hold = document.querySelector("#hold");
 const replay = document.querySelector("#replay");
+const scene = document.querySelector(".scene");
+const art = document.querySelector(".art");
+const span = bridge.querySelector(".span");
+const skyline = bridge.querySelector(".skyline");
+const showcase = document.querySelector(".showcase");
+const labels = scene.querySelectorAll("header, .intro, .rail, .plans, .annotations");
+const root = document.documentElement;
 let paused = false;
+let flying = false;
+let startAngle;
+let lastProgress;
+const ramp = (x, a, b) => {
+  const t = Math.min(1, Math.max(0, (x - a) / (b - a)));
+  return t * t * (3 - 2 * t);
+};
+
+// Move the camera toward the pivot line. Near steel passes the lens
+// faster than the skyline. The first project settles at its native size.
+function frameBridge() {
+  const p = flying ? Math.min(1, Math.max(0, scrollY / scene.clientHeight)) : 0;
+  if (lastProgress === p) return;
+  lastProgress = p;
+  const focus = ramp(p, 0, .45);
+  const reveal = ramp(p, .54, .84);
+  labels.forEach(el => {
+    el.style.opacity = 1 - ramp(p, 0, .29);
+    el.style.pointerEvents = p > .29 ? "none" : "";
+  });
+  scene.style.setProperty("--fade", ramp(p, .63, .88));
+  skyline.style.opacity = 1 - ramp(p, .44, .69);
+  art.style.translate = p ? (scene.clientWidth / 2 - art.offsetWidth / 2 - art.offsetLeft - art.offsetParent.offsetLeft) * focus + "px" : "";
+  const depth = ramp(p, .18, .91);
+  span.style.transform = p ? "scale(" + 1 / (1 - .83 * depth) + ")" : "";
+  skyline.style.transform = p ? "scale(" + (1 + depth * .77) + ")" : "";
+  showcase.style.opacity = flying ? ramp(p, .50, .71) : "";
+  showcase.style.transform = flying && p < 1
+    ? `translateY(${-100 * (1-p)}svh) perspective(1000px) translateZ(${-1600*(1-reveal)}px) rotateX(${12*(1-reveal)}deg)`
+    : "";
+  showcase.style.pointerEvents = flying && p < .7 ? "none" : "";
+  if (p > 0 && startAngle === undefined) {
+    const pose = getComputedStyle(bridge.querySelector(".lift")).transform;
+    startAngle = Math.atan2(new DOMMatrix(pose).b, new DOMMatrix(pose).a) * 180 / Math.PI;
+    bridge.classList.add("scrubbing");
+  }
+  if (p > 0) {
+    const angle = startAngle + (-68 - startAngle) * focus;
+    bridge.style.setProperty("--lift", angle + "deg");
+    bridge.style.setProperty("--gear", -angle * 28 / 16 + "deg");
+    bridge.style.setProperty("--traffic", 1 - ramp(p, 0, .12));
+  } else {
+    startAngle = undefined;
+    bridge.classList.remove("scrubbing");
+  }
+}
+function layout() {
+  root.classList.remove("flying");
+  flying = !paused && !motion.matches && !compact.matches &&
+    scene.offsetHeight <= innerHeight && innerWidth > innerHeight;
+  root.classList.toggle("flying", flying);
+  lastProgress = undefined;
+  frameBridge();
+}
 function updateMotion() {
-  hold.hidden = pause.hidden = replay.hidden = motion.matches;
+  hold.hidden = pause.hidden = motion.matches;
+  replay.hidden = motion.matches || compact.matches;
   replay.disabled = paused;
-  document.documentElement.classList.toggle("paused", paused || motion.matches);
-  bridge.classList.toggle("running", !motion.matches);
-  hold.textContent = pause.textContent = paused
-    ? "Resume motion"
-    : "Pause motion";
+  root.classList.toggle("paused", paused || motion.matches);
+  bridge.classList.toggle("running", !motion.matches && !compact.matches);
+  hold.textContent = pause.textContent = paused ? "Resume motion" : "Pause motion";
+  layout();
   renderHole();
 }
-pause.onclick = () => {
-  paused = !paused;
-  updateMotion();
-};
+let pending = false;
+window.addEventListener("scroll", () => {
+  if (!flying || pending) return;
+  pending = true;
+  requestAnimationFrame(() => {
+    pending = false;
+    frameBridge();
+  });
+}, { passive:true });
+window.addEventListener("resize", layout);
+compact.addEventListener("change", updateMotion);
+document.fonts.ready.then(layout);
+scene.addEventListener("focusin", () => {
+  if (flying && lastProgress > .1) window.scrollTo({top:0, behavior:"instant"});
+});
+showcase.addEventListener("focusin", () => {
+  if (flying && lastProgress < .92) window.scrollTo({top:scene.clientHeight, behavior:"instant"});
+});
+pause.onclick = () => { paused = !paused; updateMotion(); };
 replay.onclick = () => {
-  for (const animation of bridge.getAnimations({ subtree: true })) {
-    animation.currentTime = 0;
-  }
+  for (const animation of bridge.getAnimations({ subtree: true })) animation.currentTime = 0;
 };
 hold.onclick = () => pause.click();
+
+const videos = document.querySelectorAll("video");
+for (const video of videos) {
+  const button = video.closest("article").querySelector(".play");
+  button.hidden = false;
+  button.onclick = async () => {
+    if (!video.paused) return video.pause();
+    video.scrollIntoView({ block: "nearest" });
+    try {
+      await video.play();
+    } catch {
+      button.textContent = "Retry playback";
+    }
+  };
+  video.onplay = () => {
+    videos.forEach(other => { if (other !== video) other.pause(); });
+    button.classList.add("playing");
+    button.textContent = "Pause demo";
+  };
+  video.onpause = () => {
+    button.classList.remove("playing");
+    button.textContent = "Play demo";
+  };
+}
 const copy = document.querySelector("#copy");
 copy.hidden = !navigator.clipboard;
 copy.onclick = async () => {
