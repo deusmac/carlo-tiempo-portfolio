@@ -727,6 +727,7 @@ footer {overflow:hidden}
   .feature {padding:clamp(32px,5svh,60px) 0}
 }
 .identity, .feature .tools {text-wrap:balance}
+.identity span {white-space:nowrap}
 @media(max-width:740px){
   .intro p {text-wrap:pretty}
 }
